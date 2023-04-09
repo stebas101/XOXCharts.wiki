@@ -8,12 +8,12 @@ XOX-PointAndFigure is a web app that gets time series data and generates *Point-
 
 ## References
 
-[Investopedia: Point and Figure Charting: A Basic Introduction](https://www.investopedia.com/articles/technical/03/081303.asp)
+- [Investopedia: Point and Figure Charting: A Basic Introduction](https://www.investopedia.com/articles/technical/03/081303.asp)
 
-Heinrich Weber, Kermit Zieg
-The Complete Point-and-Figure Charting
+- Heinrich Weber, Kermit Zieg  
+The Complete Point-and-Figure Charting  
 Harriman House Publishing
 
-Jeremy du Plessis
-The Definitive Guide to Point and Figure
-Harriman House Publishing
+- Jeremy du Plessis  
+The Definitive Guide to Point and Figure  
+Harriman House Publishing  
